@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Zen Tile</string>
+    <string name="title_activity_main">Zen Tile</string>
+    <string name="package_name">com.samueldev.zentile</string>
+    <string name="custom_url_scheme">com.samueldev.zentile</string>
+</resources>

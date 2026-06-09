@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Zen Tile Voyage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #f7f5f0;
+      --card-bg: #ffffff;
+      --text-main: #2d312e;
+      --text-muted: #5e6660;
+      --accent: #5c8f72;
+      --accent-light: #e8f0eb;
+      --border-color: #e3ebd7;
+      --shadow: 0 10px 30px rgba(92, 143, 114, 0.06);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Header styling with a premium glassmorphic/zen vibe */
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+      animation: fadeInDown 0.8s ease-out;
+    }
+
+    .logo-container {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-light);
+      width: 70px;
+      height: 70px;
+      border-radius: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 20px rgba(92, 143, 114, 0.1);
+    }
+
+    .logo-emoji {
+      font-size: 2.2rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .last-updated {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+
+    /* Policy section cards */
+    .card {
+      background: var(--card-bg);
+      border-radius: 28px;
+      padding: 40px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 40px rgba(92, 143, 114, 0.1);
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid var(--accent-light);
+      padding-bottom: 12px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 24px;
+      background-color: var(--accent);
+      border-radius: 3px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+      font-weight: 400;
+    }
+
+    p strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    ul {
+      list-style-type: none;
+      margin-bottom: 20px;
+    }
+
+    li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 12px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Key-Value Tables for transparency */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    th {
+      background-color: var(--accent-light);
+      color: var(--accent);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    td strong {
+      color: var(--text-main);
+    }
+
+    .alert-box {
+      background-color: var(--accent-light);
+      border-left: 4px solid var(--accent);
+      padding: 20px;
+      border-radius: 16px;
+      margin: 25px 0;
+    }
+
+    .alert-box p {
+      margin-bottom: 0;
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 2px dashed var(--accent);
+      transition: var(--transition);
+    }
+
+    a:hover {
+      color: var(--text-main);
+      border-bottom-style: solid;
+      background-color: var(--accent-light);
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border-color);
+      margin-top: 60px;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 10px;
+      }
+      .card {
+        padding: 25px 20px;
+        border-radius: 20px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo-container">
+        <span class="logo-emoji">🧘</span>
+      </div>
+      <h1>Zen Tile Voyage</h1>
+      <div class="subtitle">Privacy Policy</div>
+      <div class="last-updated">Last Updated: June 9, 2026</div>
+    </header>
+
+    <div class="card">
+      <h2>Introduction</h2>
+      <p>Welcome to <strong>Zen Tile Voyage</strong>, a relaxing tile-matching puzzle game designed to offer a serene journey through global landmarks. Your privacy is exceptionally important to us. This Privacy Policy details how we treat your data when you install, play, and interact with Zen Tile Voyage (the "App").</p>
+      <p>By using the App, you agree to the collection and use of information in accordance with this policy.</p>
+    </div>
+
+    <div class="card">
+      <h2>Information Collection & Usage</h2>
+      <p>We believe in absolute data minimization. Zen Tile Voyage does not require user accounts, email sign-ups, or social logins to play.</p>
+      
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Storage Location</th>
+            <th>Purpose & Usage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Game Progress</strong><br>(Levels, High Scores, Streaks, Coins)</td>
+            <td>On-device (Local Storage)</td>
+            <td>Keeps track of your puzzle achievements, progress through levels, daily challenges, and virtual coin balances. This data never leaves your device.</td>
+          </tr>
+          <tr>
+            <td><strong>App Preferences</strong><br>(Sound settings, tutorial logs)</td>
+            <td>On-device (Local Storage)</td>
+            <td>Saves your customized volume preferences and tracks whether you have already seen the starter instructions.</td>
+          </tr>
+          <tr>
+            <td><strong>Personal Data</strong><br>(Names, Emails, Phone Numbers)</td>
+            <td>Not Collected</td>
+            <td>We do not collect, store, or transmit any personally identifiable information. You can play completely anonymously.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="alert-box">
+        <p>💡 <strong>Note:</strong> Since your game progress is stored locally on your device via browser local storage, clearing your App data or uninstalling the App will permanently delete your game state, coins, and levels completed.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Third-Party Advertising Services</h2>
+      <p>To support the free availability of the game, Zen Tile Voyage integrates <strong>Google AdMob</strong> to serve non-personalized and personalized advertisements. These third-party networks may collect and use device data to optimize ad delivery.</p>
+      <p>Google AdMob may collect and process information such as:</p>
+      <ul>
+        <li>Unique mobile device identifiers (e.g., Android Advertising ID / AAID)</li>
+        <li>IP address and approximate location data</li>
+        <li>Device information (model, operating system, and connection speed)</li>
+        <li>In-app interaction data (such as when ads are viewed or clicked)</li>
+      </ul>
+      <p>For more details on how Google uses this data, please visit Google's policy page: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Children's Privacy</h2>
+      <p>Zen Tile Voyage does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. Because we do not collect any personal information whatsoever on our servers, there is no risk of child personal data exposure.</p>
+    </div>
+
+    <div class="card">
+      <h2>Changes to this Policy</h2>
+      <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. We recommend reviewing this page periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact Us</h2>
+      <p>If you have any questions or suggestions about this Privacy Policy, please feel free to reach out to us at our project repository on GitHub: <a href="https://github.com/Rophsyabc/Zen-Tile" target="_blank" rel="noopener noreferrer">https://github.com/Rophsyabc/Zen-Tile</a>.</p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Zen Tile Voyage. Crafted with peace and mindfulness.</p>
+    </footer>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog"
+    android:padding="24dp"
+    android:layout_margin="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STATISTICS"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold|italic"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Grid of Stats -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignBounds"
+        android:columnOrderPreserved="false"
+        android:layout_marginBottom="20dp">
+
+        <!-- Stat 1 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_pill_dark"
+            android:padding="12dp"
+            android:layout_margin="4dp">
+            <TextView
+                android:id="@+id/statCompleted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="COMPLETED"
+                android:textColor="#94a3b8"
+                android:textSize="9sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Stat 2 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_pill_dark"
+            android:padding="12dp"
+            android:layout_margin="4dp">
+            <TextView
+                android:id="@+id/statWinRate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WIN RATE"
+                android:textColor="#94a3b8"
+                android:textSize="9sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Stat 3 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_pill_dark"
+            android:padding="12dp"
+            android:layout_margin="4dp">
+            <TextView
+                android:id="@+id/statHighestLevel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HIGHEST LVL"
+                android:textColor="#94a3b8"
+                android:textSize="9sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Stat 4 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_pill_dark"
+            android:padding="12dp"
+            android:layout_margin="4dp">
+            <TextView
+                android:id="@+id/statTotalCoins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOTAL COINS"
+                android:textColor="#94a3b8"
+                android:textSize="9sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/statWinsLosses"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wins: 0 | Losses: 0"
+        android:textColor="#64748b"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Close Button -->
+    <Button
+        android:id="@+id/btnStatsClose"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="CLOSE"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button_blue"
+        style="?android:attr/borderlessButtonStyle"/>
+</LinearLayout>

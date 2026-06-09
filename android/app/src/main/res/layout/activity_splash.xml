@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient">
+
+    <!-- Centered content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="40dp">
+
+        <!-- Round Game Image / Icon -->
+        <FrameLayout
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/bg_circle_splash"
+            android:clipToOutline="true"
+            android:elevation="12dp">
+
+            <ImageView
+                android:id="@+id/splashImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/splash"
+                android:scaleType="centerCrop"
+                android:alpha="0" />
+        </FrameLayout>
+
+        <!-- Welcome to -->
+        <TextView
+            android:id="@+id/splashWelcomeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to"
+            android:textColor="#DDEEFF"
+            android:textSize="20sp"
+            android:letterSpacing="0.12"
+            android:alpha="0"
+            android:fontFamily="sans-serif-light" />
+
+        <!-- Zen Tile -->
+        <TextView
+            android:id="@+id/splashTitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zen Tile"
+            android:textColor="#FFFFFF"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            android:alpha="0"
+            android:layout_marginTop="4dp"
+            android:fontFamily="sans-serif-medium" />
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/splashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Match · Collect · Conquer"
+            android:textColor="#AADDFF"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"
+            android:alpha="0"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-light" />
+
+    </LinearLayout>
+
+</FrameLayout>
